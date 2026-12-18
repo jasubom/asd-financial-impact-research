@@ -1,0 +1,14 @@
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+data/
+*.docx
+*.pptx
+*.xlsx
+*.sav
+*.rds
+*.RData
+# Do not accidentally commit research data or output derived from it.
+private/
+results/
